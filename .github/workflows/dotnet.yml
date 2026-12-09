@@ -1,0 +1,16 @@
+name: dotnet
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 9.0.x
+      - run: dotnet test tests/IoTSharp.TimeSeries.Provider.Tests/IoTSharp.TimeSeries.Provider.Tests.csproj --configuration Release
+      - run: dotnet pack src/IoTSharp.TimeSeries.Provider/IoTSharp.TimeSeries.Provider.csproj --configuration Release --no-build
