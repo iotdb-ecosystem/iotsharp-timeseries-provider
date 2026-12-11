@@ -106,3 +106,7 @@ The suite validates request routing, response mapping, parameter handling, schem
 ## Scope
 
 This package provides the ADO.NET connection and command surface. It does not include EF Core model conventions, transaction semantics, connection pooling, retry policies, or an ORM adapter.
+
+## Provenance
+
+This project is the Apache IoTDB counterpart of [`IoTSharp/TaosConnector`](https://github.com/IoTSharp/TaosConnector), a TDengine ORM provider integration. Upstream is licensed under MIT; any upstream code adapted for IoTDB remains under that license. Attribution is recorded in [NOTICE](NOTICE).
