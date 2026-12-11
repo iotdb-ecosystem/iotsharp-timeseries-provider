@@ -106,7 +106,3 @@ dotnet test tests/IoTSharp.TimeSeries.Provider.Tests/IoTSharp.TimeSeries.Provide
 ## 范围
 
 此包提供 ADO.NET 连接和命令接口，不包含 EF Core 模型约定、事务语义、连接池、重试策略或 ORM 适配器。
-
-## 上游来源
-
-本项目是 [`IoTSharp/TaosConnector`](https://github.com/IoTSharp/TaosConnector) 的 Apache IoTDB 对应实现，该上游是面向 TDengine 的 ORM 集成。上游采用 MIT 协议，本项目改编自上游的部分沿用该协议，署名见 [NOTICE](NOTICE)。
